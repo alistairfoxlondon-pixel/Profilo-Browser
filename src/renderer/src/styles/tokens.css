@@ -1,0 +1,150 @@
+/* ============================================================
+   GPT Browser design tokens
+   A restrained, high-contrast dark system with a single accent.
+   ============================================================ */
+
+:root {
+  color-scheme: dark;
+
+  /* surfaces - layered by elevation, subtle blue-black */
+  --bg-root: #08090c;
+  --bg-shell: #0b0d12;
+  --bg-panel: #0f1218;
+  --bg-raised: #141821;
+  --bg-elevated: #191e29;
+  --bg-input: #0c0f15;
+  --bg-hover: rgba(255, 255, 255, 0.038);
+  --bg-active: rgba(255, 255, 255, 0.062);
+  --bg-selected: rgba(124, 108, 255, 0.13);
+
+  /* borders */
+  --border-subtle: rgba(255, 255, 255, 0.055);
+  --border-default: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-focus: rgba(124, 108, 255, 0.6);
+
+  /* text - every step meets WCAG AA on --bg-root and --bg-raised */
+  --text-primary: #eef1f7;   /* 17.6:1 */
+  --text-secondary: #b6bccb; /* 10.2:1 */
+  --text-tertiary: #9aa1b4;  /* 7.1:1  */
+  --text-quaternary: #8d94a7; /* 5.9:1 root, 5.5:1 on raised */
+  --text-disabled: #6b7285;  /* 3.1:1 - decorative only, never body copy */
+  --accent-text: #b3a7ff;    /* 7.4:1 on accent-soft pills */
+  --text-inverse: #08090c;
+
+  /* accent */
+  --accent: #7c6cff;
+  --accent-hover: #8d7fff;
+  --accent-active: #6a58f5;
+  /* solid fill for white-on-accent surfaces: 6.1:1 with #fff */
+  --accent-solid: #5b48e0;
+  --accent-solid-hover: #6a58f5;
+  --accent-solid-active: #5240d6;
+  --accent-soft: rgba(124, 108, 255, 0.14);
+  --accent-softer: rgba(124, 108, 255, 0.07);
+  --accent-ring: rgba(124, 108, 255, 0.28);
+
+  /* semantic */
+  --success: #2fd48a;
+  --success-soft: rgba(47, 212, 138, 0.13);
+  --warning: #f5b544;
+  --warning-soft: rgba(245, 181, 68, 0.13);
+  --danger: #ff5f6d;
+  --danger-soft: rgba(255, 95, 109, 0.13);
+  --info: #4cc2ff;
+  --info-soft: rgba(76, 194, 255, 0.13);
+
+  /* platform colours */
+  --win: #4cc2ff;
+  --mac: #c9c9d1;
+  --linux: #f5b544;
+  --android: #3ddc84;
+  --ipad: #b18cff;
+
+  /* radii */
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --r-full: 999px;
+
+  /* spacing scale (4px base) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  --s-9: 56px;
+
+  /* typography */
+  --font-sans: 'Inter var', 'Inter', -apple-system, 'Segoe UI Variable Display', 'Segoe UI', system-ui,
+    sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, monospace;
+
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-base: 13px;
+  --fs-md: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 20px;
+  --fs-2xl: 26px;
+  --fs-3xl: 34px;
+
+  --lh-tight: 1.2;
+  --lh-snug: 1.4;
+  --lh-normal: 1.55;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+
+  /* elevation */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.55);
+  --shadow-xl: 0 28px 80px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 0 1px var(--accent-ring), 0 8px 32px rgba(124, 108, 255, 0.22);
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 110ms;
+  --dur-base: 170ms;
+  --dur-slow: 280ms;
+
+  /* layout */
+  --titlebar-h: 44px;
+  --sidebar-w: 236px;
+  --sidebar-w-collapsed: 68px;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-root: #f6f7fa;
+  --bg-shell: #ffffff;
+  --bg-panel: #ffffff;
+  --bg-raised: #f7f8fb;
+  --bg-elevated: #eef0f6;
+  --bg-input: #ffffff;
+  --bg-hover: rgba(10, 14, 25, 0.045);
+  --bg-active: rgba(10, 14, 25, 0.075);
+  --bg-selected: rgba(124, 108, 255, 0.1);
+  --border-subtle: rgba(10, 14, 25, 0.07);
+  --border-default: rgba(10, 14, 25, 0.11);
+  --border-strong: rgba(10, 14, 25, 0.18);
+  --text-primary: #10131b;
+  --text-secondary: #565e73;
+  --text-tertiary: #5d6579;
+  --text-disabled: #6f7686;
+  --accent-text: #5038cc;
+  --text-inverse: #ffffff;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.07);
+  --shadow-md: 0 4px 16px rgba(16, 24, 40, 0.09);
+  --shadow-lg: 0 16px 48px rgba(16, 24, 40, 0.13);
+  --shadow-xl: 0 28px 80px rgba(16, 24, 40, 0.17);
+}

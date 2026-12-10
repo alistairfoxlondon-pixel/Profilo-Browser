@@ -1,0 +1,45 @@
+appId: ai.gptbrowser.app
+productName: GPT Browser
+copyright: Copyright © 2025 GPT Browser
+
+directories:
+  buildResources: build
+  output: release
+
+files:
+  - out/**/*
+  - package.json
+  - '!**/*.map'
+  - '!**/{.eslintrc,.editorconfig,.prettierrc}'
+
+extraResources:
+  - from: src/main/fingerprint/inject.core.js
+    to: inject.core.js
+
+asar: true
+# 'store' keeps installer packing memory-flat; switch to 'maximum' on a build
+# machine with plenty of RAM if you want the smallest download.
+compression: store
+asarUnpack:
+  - resources/**
+
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  artifactName: GPT-Browser-${version}-${arch}.${ext}
+  requestedExecutionLevel: asInvoker
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: GPT Browser
+  deleteAppDataOnUninstall: false
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+
+fileAssociations: []

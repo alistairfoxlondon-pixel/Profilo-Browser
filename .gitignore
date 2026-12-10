@@ -1,3 +1,38 @@
+# dependencies
 node_modules/
+.npm/
+
+# build output
 out/
+dist/
 release/
+*.tsbuildinfo
+.tmp-assets/
+
+# test artefacts and screenshots
+test-results/
+ui-shots/
+*.log
+*.out.txt
+*.err.txt
+shot.png
+probe.*
+dbg-*
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# local env
+.env
+.env.*
+!.env.example
+
+# packages
+*.7z
+*.zip
+*.exe
+*.blockmap

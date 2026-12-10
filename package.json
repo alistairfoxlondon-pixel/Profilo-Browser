@@ -1,0 +1,62 @@
+{
+  "name": "gpt-browser",
+  "productName": "GPT Browser",
+  "version": "1.1.0",
+  "description": "GPT Browser - Professional anti-detect browser with centralized history, fingerprint isolation and proxy intelligence.",
+  "main": "./out/main/index.js",
+  "author": "Profilo Browser",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "start": "electron-vite preview",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "dist": "electron-vite build && electron-builder --win --x64",
+    "dist:dir": "electron-vite build && electron-builder --win --x64 --dir",
+    "test": "node scripts/test-run.mjs",
+    "test:features": "node scripts/test-features.mjs",
+    "test:detection": "node scripts/test-detection.mjs",
+    "test:ui": "node scripts/ui-audit.mjs",
+    "test:style": "node scripts/style-audit.mjs",
+    "test:packaged": "node scripts/test-packaged.mjs",
+    "test:layout": "node scripts/audit-layout.mjs",
+    "test:contrast": "node scripts/audit-contrast.mjs",
+    "test:assets": "node scripts/verify-assets.mjs",
+    "icon": "node scripts/make-icon-raster.mjs"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.6.2",
+    "electron-builder": "^26.0.12",
+    "electron-vite": "^4.0.0",
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  },
+  "homepage": "https://github.com/alistairfoxlondon-pixel/Profilo-Browser",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alistairfoxlondon-pixel/Profilo-Browser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alistairfoxlondon-pixel/Profilo-Browser/issues"
+  },
+  "keywords": [
+    "anti-detect",
+    "browser",
+    "fingerprint",
+    "privacy",
+    "electron"
+  ]
+}
